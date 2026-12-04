@@ -1,0 +1,20 @@
+{
+  "region": "ap-southeast-2",
+  "training_job": "delivery-delay-7f6ee497b5",
+  "training_status": "Completed",
+  "endpoint": "delivery-delay-7f6ee497b5",
+  "endpoint_status": "InService",
+  "request": {
+    "distance_km": 55.75,
+    "traffic_index": 0.194,
+    "promised_minutes": 136,
+    "temperature_c": 25.09,
+    "humidity_pct": 70.47,
+    "rainfall_mm": 0
+  },
+  "response": {
+    "late": 0,
+    "late_probability": 0.05194071567171376
+  },
+  "matches_local_prediction": true
+}

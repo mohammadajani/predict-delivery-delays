@@ -1,0 +1,13 @@
+flowchart LR
+    H[Shipment CSV] --> P[Pandas validation and hourly join]
+    W[Mock weather REST API] --> P
+    P --> S[Private Amazon S3 bucket]
+    S --> T[SageMaker training job]
+    E[Amazon ECR container] --> T
+    E --> M[SageMaker Serverless endpoint]
+    T --> A[Model artifact in S3]
+    A --> M
+    D[Dispatch application] -->|IAM-authenticated request| M
+    M -->|Class and late probability| D
+    T --> C[CloudWatch logs]
+    M --> C
